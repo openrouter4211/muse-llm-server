@@ -1,0 +1,8 @@
+{
+  "name": "muse-llm-server",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {},
+  "postCreateCommand": "bash setup.sh",
+  "forwardPorts": [8080],
+  "portsAttributes": { "8080": { "label": "llama-server", "visibility": "public" } }
+}
